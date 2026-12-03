@@ -1,1 +1,23 @@
-<p>navbar works!</p>
+<div class="pull-cord-nav" [class.is-open]="isOpen">
+  <!-- The Scroll Menu -->
+  <nav class="scroll-menu">
+    <div class="scroll-content">
+      <ul>
+        <li><a routerLink="/">Home</a></li>
+        <li><a routerLink="/about">About</a></li>
+        <li><a routerLink="/services">Services</a></li>
+        <li><a routerLink="/contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- The Taut String/Rope -->
+  <div class="rope-container">
+    <img src="/asset/rope.jpg" alt="" class="rope-img" />
+  </div>
+
+  <!-- The Black Moon Trigger -->
+  <button class="moon-trigger" (click)="toggleMenu()" aria-label="Toggle navigation menu">
+    <img src="/asset/moon.jpg" alt="Moon" class="moon-img" />
+  </button>
+</div>

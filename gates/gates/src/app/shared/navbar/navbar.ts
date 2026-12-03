@@ -1,12 +1,17 @@
-// shared/navbar/navbar.ts
 import { Component } from '@angular/core';
-import { RouterLink } from '@angular/router'; // Example dependency
+import { CommonModule } from '@angular/common';
 
 @Component({
-  selector: 'app-navbar',
+  selector: 'navbar',
   standalone: true,
-  imports: [RouterLink],
+  imports: [CommonModule],
   templateUrl: './navbar.html',
-  styleUrl: './navbar.css',
+  styleUrls: ['./navbar.css'],
 })
-export class Navbar {}
+export class Navbar {
+  isOpen = false;
+
+  toggleMenu(): void {
+    this.isOpen = !this.isOpen;
+  }
+}
